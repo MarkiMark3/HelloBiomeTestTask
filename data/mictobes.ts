@@ -1,0 +1,88 @@
+import { Microbe } from "../types/microbes";
+
+export const microbes: Microbe[] = [
+  {
+    id: "1",
+    name: "Cutibacterium acnes",
+    type: "bacteria",
+    abundance: 32,
+    role: "beneficial",
+  },
+  {
+    id: "2",
+    name: "Staphylococcus epidermidis",
+    type: "bacteria",
+    abundance: 24,
+    role: "beneficial",
+  },
+  {
+    id: "3",
+    name: "Malassezia globosa",
+    type: "fungi",
+    abundance: 18,
+    role: "neutral",
+  },
+  {
+    id: "4",
+    name: "Candida albicans",
+    type: "fungi",
+    abundance: 6,
+    role: "pathogenic",
+  },
+  {
+    id: "5",
+    name: "Staphylococcus aureus",
+    type: "bacteria",
+    abundance: 8,
+    role: "pathogenic",
+  },
+  {
+    id: "6",
+    name: "Micrococcus luteus",
+    type: "bacteria",
+    abundance: 5,
+    role: "neutral",
+  },
+  {
+    id: "7",
+    name: "Corynebacterium jeikeium",
+    type: "bacteria",
+    abundance: 7,
+    role: "neutral",
+  },
+  {
+    id: "8",
+    name: "Malassezia restricta",
+    type: "fungi",
+    abundance: 12,
+    role: "neutral",
+  },
+  {
+    id: "9",
+    name: "Aspergillus niger",
+    type: "fungi",
+    abundance: 3,
+    role: "pathogenic",
+  },
+  {
+    id: "10",
+    name: "Kocuria rhizophila",
+    type: "bacteria",
+    abundance: 4,
+    role: "neutral",
+  },
+  {
+    id: "11",
+    name: "Streptococcus mitis",
+    type: "bacteria",
+    abundance: 6,
+    role: "neutral",
+  },
+  {
+    id: "12",
+    name: "Malassezia furfur",
+    type: "fungi",
+    abundance: 9,
+    role: "neutral",
+  },
+];
