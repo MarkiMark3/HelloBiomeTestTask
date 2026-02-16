@@ -10,6 +10,8 @@ npm install
 npm run dev
 visit http://localhost:3000
 ```
+## Vercel Link:
+- https://hello-biome-test-task.vercel.app/
 
 ## Tech Stack
   1. React
